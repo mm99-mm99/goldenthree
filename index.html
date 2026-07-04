@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>MM99 - Cây Táo May Mắn</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-stars"></div>
+  <main class="app">
+    <header class="hero">
+      <img class="logo" src="logo.png" alt="MM99" />
+      <h1>CÂY TÁO MAY MẮN</h1>
+      <p class="sub">Chọn 1 quả táo trên cây để hái lộc</p>
+    </header>
+
+    <section class="stage-card">
+      <div class="hint">Nhấn vào một quả táo đỏ để nhận quà may mắn</div>
+      <div class="tree-scene" id="treeScene">
+        <div class="moon"></div>
+        <div class="sparkle s1"></div><div class="sparkle s2"></div><div class="sparkle s3"></div>
+        <div class="tree" id="tree">
+          <div class="trunk">
+            <div class="trunk-line l1"></div><div class="trunk-line l2"></div><div class="trunk-line l3"></div>
+          </div>
+          <div class="branch b1"></div><div class="branch b2"></div><div class="branch b3"></div><div class="branch b4"></div><div class="branch b5"></div>
+          <div class="crown" id="crown"></div>
+          <div class="apples" id="apples"></div>
+        </div>
+        <div class="ground"></div>
+        <div class="fall-layer" id="fallLayer"></div>
+      </div>
+      <button class="pick-btn" id="randomBtn">HÁI NGẪU NHIÊN</button>
+    </section>
+
+    <section class="info-card">
+      <h2>THÔNG TIN</h2>
+      <div class="info-row"><span>ID thiết bị</span><b id="deviceId"></b></div>
+      <div class="info-row"><span>Thời gian hiện tại</span><b id="currentTime"></b></div>
+      <div class="info-row"><span>Mã xác minh</span><b id="verifyCode"></b></div>
+      <div class="info-row"><span>Lượt còn lại hôm nay</span><b id="leftCount">2 / 2</b></div>
+      <p class="note">Vui lòng chụp màn hình đầy đủ thời gian, mã xác minh và kết quả nhận thưởng.</p>
+    </section>
+
+    <section class="history-card">
+      <h2>LỊCH SỬ TRÚNG THƯỞNG</h2>
+      <div class="history-head"><span>THỜI GIAN</span><span>GIẢI THƯỞNG</span></div>
+      <div id="historyList" class="history-list"></div>
+    </section>
+  </main>
+
+  <div class="modal" id="resultModal" aria-hidden="true">
+    <div class="modal-box">
+      <div class="burst"></div>
+      <div class="scroll-paper">
+        <h3>CHÚC MỪNG!</h3>
+        <p>Bạn đã trúng</p>
+        <strong id="winAmount">8.888</strong>
+      </div>
+      <div class="modal-meta">
+        <div>Thời gian: <span id="winTime"></span></div>
+        <div>Mã xác minh: <span id="winCode"></span></div>
+      </div>
+      <button id="closeModal">XÁC NHẬN</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
